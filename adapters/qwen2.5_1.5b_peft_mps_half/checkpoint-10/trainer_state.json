@@ -1,0 +1,49 @@
+{
+  "best_global_step": 10,
+  "best_metric": 3.1297833919525146,
+  "best_model_checkpoint": "/Users/tejaskoli/Desktop/finetune/adapters/qwen2.5_1.5b_peft_mps_half/checkpoint-10",
+  "epoch": 0.013322231473771857,
+  "eval_steps": 1000,
+  "global_step": 10,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 0.0013322231473771858,
+      "grad_norm": 0.40870678424835205,
+      "learning_rate": 0.0,
+      "loss": 3.123744487762451,
+      "step": 1
+    },
+    {
+      "epoch": 0.013322231473771857,
+      "eval_loss": 3.1297833919525146,
+      "eval_runtime": 1104.5562,
+      "eval_samples_per_second": 0.209,
+      "eval_steps_per_second": 0.209,
+      "step": 10
+    }
+  ],
+  "logging_steps": 25,
+  "max_steps": 10,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 1,
+  "save_steps": 1000,
+  "stateful_callbacks": {
+    "TrainerControl": {
+      "args": {
+        "should_epoch_stop": false,
+        "should_evaluate": false,
+        "should_log": false,
+        "should_save": true,
+        "should_training_stop": true
+      },
+      "attributes": {}
+    }
+  },
+  "total_flos": 499978719934464.0,
+  "train_batch_size": 1,
+  "trial_name": null,
+  "trial_params": null
+}

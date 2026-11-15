@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# --- corpus and derived data -----------------------------------------------
+# The source corpus (~1,900 files per stage, ~270 MB) and the derived datasets
+# are regenerable from scripts/prepare_dataset.py and scripts/extract_k_only.py.
+# Uncomment to track them instead.
+transcripts/
+clean transcript/
+k_only/
+data/
+
+# --- trained artifacts ------------------------------------------------------
+# Adapter weights are large binaries; keep the configs, drop the weights.
+adapters/**/*.safetensors
+adapters/**/*.bin
+adapters/**/*.pt
+adapters/**/*.pth
+
+# --- caches -----------------------------------------------------------------
+.hf_cache/
+huggingface/
+.cache/
+mlx_cache/

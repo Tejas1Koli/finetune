@@ -1,0 +1,31 @@
+# Dependencies for the finetune project.
+#
+# Two hardware profiles are supported; install the one that matches your machine.
+#
+#   Apple Silicon (MPS / MLX):
+#     pip install -r requirements.txt
+#
+#   CUDA GPU:
+#     pip install torch --index-url https://download.pytorch.org/whl/cu128
+#     pip install -r requirements.txt
+#     pip install bitsandbytes        # only needed for the 4-bit NF4 path
+#
+# Versions below are the ones verified in the repo's .venv (Python 3.14).
+
+# --- core (needed by every path) -------------------------------------------
+torch==2.15.0
+transformers==5.22.1
+peft==0.21.2
+datasets==5.1.0
+accelerate==1.15.0
+safetensors==0.8.0
+numpy==2.5.4
+packaging==26.3
+
+# --- Apple Silicon only ----------------------------------------------------
+# mlx==0.32.4
+# mlx-lm==0.32.2
+
+# --- optional ---------------------------------------------------------------
+# matplotlib        # loss curves in qwen2.5_1.5b_full_finetune.ipynb
+# bitsandbytes      # 4-bit NF4 QLoRA (scripts/train_k_only_cuda.py)

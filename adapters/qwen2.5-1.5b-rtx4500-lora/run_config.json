@@ -1,0 +1,19 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "train_file": "data/k_only_completion/train.jsonl",
+  "valid_file": "data/k_only_completion/valid.jsonl",
+  "test_file": "data/k_only_completion/test.jsonl",
+  "max_seq_length": 1024,
+  "num_epochs": 3,
+  "batch_size": 1,
+  "grad_accum": 16,
+  "effective_batch": 16,
+  "learning_rate": 0.0001,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05
+  },
+  "device": "mps",
+  "vram_gb": 0.0
+}

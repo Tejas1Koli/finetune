@@ -1,0 +1,15 @@
+{
+  "model_id": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "data_dir": "/Users/tejaskoli/Desktop/finetune/data/k_only_completion",
+  "run_dir": "/Users/tejaskoli/Desktop/finetune/adapters/k_only_serious_1p5b",
+  "iters": 10000,
+  "save_every": 500,
+  "steps_per_eval": 250,
+  "max_seq_length": 2048,
+  "batch_size": 2,
+  "grad_accumulation_steps": 4,
+  "effective_batch_size": 8,
+  "learning_rate": 1e-05,
+  "num_layers": 16,
+  "seed": 42
+}
