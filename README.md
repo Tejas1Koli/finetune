@@ -1,5 +1,10 @@
 # finetune — continued pretraining of Qwen2.5-1.5B on Krishnamurti talk transcripts
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+[![MLX](https://img.shields.io/badge/mlx-Apple%20Silicon-000000.svg)](https://github.com/ml-explore/mlx)
+[![PyTorch](https://img.shields.io/badge/pytorch-2.x-ee4c2c.svg)](https://pytorch.org/)
+
 Goal: take ~1,765 hours of J. Krishnamurti's recorded talks and continue-pretrain a
 small instruct model (`Qwen2.5-1.5B-Instruct`) on them, so the model reproduces the
 speaker's philosophical **voice** — the way he frames a question, the vocabulary he
@@ -320,5 +325,20 @@ documentation gap.
 - **Base vs adapted is compared with the adapter toggled off**, not with two separate
   model loads — `model.disable_adapter()` in the Transformers paths, `--adapter-path`
   in the MLX path.
+
+---
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
+---
+
+## Citation
+
+If you use this pipeline or the resulting adapters, please cite the source talks
+(J. Krishnamurti, public talks on YouTube) and note that the transcripts are
+auto-captioned and therefore noisy.
+
 
 # finetune
