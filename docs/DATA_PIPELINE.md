@@ -14,14 +14,14 @@ One JSON file per video, 1,911 files.
 
 ```json
 {
-  "video_id": "--ZeD2gj5kc",
-  "title": "Whatever you do out of confusion will be confused | J. Krishnamurti",
-  "url": "https://www.youtube.com/watch?v=--ZeD2gj5kc",
+  "video_id": "example-video-id",
+  "title": "Synthetic example transcript",
+  "url": "https://example.invalid/watch?v=example",
   "language": "en",
   "is_generated": false,
   "segment_count": 61,
   "segments": [
-    {"text": "You're an Englishman because you\nhave been conditioned from childhood",
+    {"text": "This is a synthetic caption segment for demonstrating the record format.",
      "start": 0.8, "duration": 5.14}
   ]
 }
@@ -78,7 +78,7 @@ Normalisation (`normalise`) applied to both:
 Auto captions additionally have a formulaic preamble stripped:
 
 ```
-"This is J. Krishnamurti's second public talk at Brockwood Park 1970."
+"This is a speaker's third public talk in 1970."
 ```
 
 The `PREAMBLE` regex matches `this is|this was|here is` … up to a 4-digit year at the
@@ -91,16 +91,16 @@ answer with that sentence.
 
 ---
 
-## Stage 2 — `k_only/`
+## Stage 2 — `clean transcript/k_only/`
 
-`scripts/extract_k_only.py`. Output lives at the repo root `k_only/` (the script's
-`OUTPUT` constant currently points at `clean transcript/k_only/` — see Known gaps #2).
+`scripts/extract_k_only.py`. It reads `clean transcript/*.json` and writes to
+`clean transcript/k_only/`. The repository also contains a separate root-level
+`k_only/` directory used as the default input to the K-only dataset builder.
 
 ### Goal
 
-Keep only what Krishnamurti **said**, discarding the questions put to him. The result
-is a corpus of unbroken philosophical monologue — ideal for continued pretraining,
-since the model learns the voice without learning to answer questions it never saw.
+Keep K-labeled turns and unlabeled text while discarding Q-labeled turns. The result
+is a speaker-focused text corpus for dataset processing and analysis.
 
 ### Algorithm
 
@@ -129,8 +129,9 @@ Text before the first `Q:` is kept — that is usually the talk's introduction.
 
 ## Stage 3 — `data/k_only_completion/`
 
-Produced by `k_only_pretraining.ipynb`. This stage writes the normalized, split
-JSONL dataset and its validation metadata.
+Produced by `scripts/build_k_only_dataset.py` from plain-text files in `k_only/`
+by default. This stage writes the normalized, split JSONL dataset and its
+validation metadata.
 
 ### Normalisation
 
@@ -174,7 +175,7 @@ Because the unit is the document, no transcript can appear in two splits.
 `train.jsonl` / `valid.jsonl` / `test.jsonl` — one JSON object per line:
 
 ```json
-{"text": "You're an Englishman because you have been conditioned from childhood\nto think that you're an Englishman, ..."}
+{"text": "This synthetic example illustrates a text field in one JSON Lines row."}
 ```
 
 Each row is a **raw completion**, not a chat message. `{"messages": [...]}` is only
@@ -193,7 +194,7 @@ produced by the older `prepare_dataset.py` path.
 Kept separate so the training rows stay minimal:
 
 ```json
-{"split": "train", "source": "--ZeD2gj5kc.json", "sha256": "…", "chunk_index": 0, "words": 412}
+{"split": "train", "source": "example-video.json", "sha256": "synthetic-hash", "chunk_index": 0, "words": 412}
 ```
 
 Maps every chunk back to its source file, content hash, and position.
@@ -214,8 +215,7 @@ Maps every chunk back to its source file, content hash, and position.
 }
 ```
 
-Token counts are an **estimate** of `words × 1.32`, for planning only — training
-always uses the real model tokenizer.
+Token counts are an **estimate** of `words × 1.32`, for planning only.
 
 ---
 
@@ -265,9 +265,9 @@ number of auto-caption documents (sampled deterministically).
 
 ---
 
-## Stage 4 — `data/k_only_completion_half/`
+## Optional half-corpus variant — `data/k_only_completion_half/`
 
-A 50% subset used for quicker runs:
+A 50% subset of the completion data:
 
 | File | Rows |
 |---|---|
@@ -280,7 +280,7 @@ No `test.jsonl`, no `manifest.jsonl`, no `stats.json`.
 
 ## Validation
 
-`k_only_pretraining.ipynb` cell 6 defines `validate_dataset()`:
+`scripts/validate_k_only_dataset.py` checks:
 
 1. Every JSONL row parses and has non-empty `text`
 2. The set of source SHA-256 hashes is collected per split from `manifest.jsonl`
@@ -294,8 +294,7 @@ An intersection raises `AssertionError('Source leakage detected between splits')
 This is the check that guarantees the 12,010-row train set never contains a chunk of
 a transcript that also appears in the evaluation set.
 
-`prepare_dataset.py` enforces the same property by shuffling documents rather than
-chunks.
+`prepare_dataset.py` also splits documents rather than chunks.
 
 ---
 
@@ -303,10 +302,10 @@ chunks.
 
 | Knob | Value | Where |
 |---|---|---|
-| Seed | 42 | notebook cell 2 (`SEED`), `prepare_dataset.py --seed` |
-| Split fractions | valid 2%, test 1% | notebook cell 2, `--valid-frac` / `--test-frac` |
-| Chunk bounds | 120–700 words | notebook cell 2, `--min-words` / `--max-words` |
-| Token estimate | words × 1.32 | `approximate_tokens()` / `--` in `prepare_dataset.py` |
+| Seed | 42 | `build_k_only_dataset.py --seed`, `prepare_dataset.py --seed` |
+| Split fractions | valid 2%, test 1% | `--valid-frac` / `--test-frac` in both builders |
+| Chunk bounds | 120–700 words | `--min-words` / `--max-words` in both builders |
+| Token estimate | words × 1.32 | `build_k_only_dataset.py` and `prepare_dataset.py` |
 
 Both dataset builders are deterministic for a given seed: same seed + same input
 directory → byte-identical JSONL.

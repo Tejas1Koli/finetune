@@ -12,8 +12,9 @@ venv/
 .ipynb_checkpoints/
 
 # --- corpus and derived data -----------------------------------------------
-# The source corpus (~1,900 files per stage, ~270 MB) and the derived datasets
-# are regenerable from scripts/prepare_dataset.py and scripts/extract_k_only.py.
+# The source corpus (~1,900 files per stage, ~270 MB) and derived datasets
+# are regenerable from scripts/prepare_dataset.py, scripts/extract_k_only.py,
+# and scripts/build_k_only_dataset.py.
 # Uncomment to track them instead.
 transcripts/
 clean transcript/
