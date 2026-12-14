@@ -1,6 +1,6 @@
 # Data pipeline
 
-Four stages take raw YouTube caption dumps to MLX/Transformers-ready JSONL.
+Four stages take raw YouTube caption dumps to processed JSONL datasets.
 
 ```
 transcripts/  →  clean transcript/  →  k_only/  →  data/k_only_completion/
@@ -129,8 +129,8 @@ Text before the first `Q:` is kept — that is usually the talk's introduction.
 
 ## Stage 3 — `data/k_only_completion/`
 
-Produced by `k_only_pretraining.ipynb` cells 2–7. This is the dataset every current
-training run consumes.
+Produced by `k_only_pretraining.ipynb`. This stage writes the normalized, split
+JSONL dataset and its validation metadata.
 
 ### Normalisation
 
@@ -275,11 +275,6 @@ A 50% subset used for quicker runs:
 | `valid.jsonl` | 231 |
 
 No `test.jsonl`, no `manifest.jsonl`, no `stats.json`.
-
-Consumed by:
-- `smol_lm_cpt.ipynb` — trains on half of `k_only_completion/train.jsonl`, validates on
-  `k_only_completion_half/valid.jsonl`
-- `adapters/smol_lm_mlx/` — the MLX SmolLM-360M run
 
 ---
 

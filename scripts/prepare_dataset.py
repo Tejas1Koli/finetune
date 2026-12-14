@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Turn the raw YouTube transcript JSONs into fine-tuning datasets for MLX-LM.
+Turn raw YouTube transcript JSON records into processed dataset variants.
 
 Input : transcripts/*.json  (video_id, title, segments[{text,start,duration}], is_generated)
 Output: data/<variant>/{train,valid,test}.jsonl

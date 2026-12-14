@@ -85,11 +85,19 @@ From `k_only_pretraining.ipynb` cell 9 and `scripts/run_k_only_llm.sh`:
 
 ```bash
 scripts/run_k_only_llm.sh train          # 10,000 iters → adapters/k_only_serious_1p5b
+scripts/run_k_only_llm.sh quick-train    # 1,500 minibatches (~25% of train rows)
 scripts/run_k_only_llm.sh eval           # base vs adapter
 scripts/run_k_only_llm.sh test-base
 scripts/run_k_only_llm.sh test-adapted
 scripts/run_k_only_llm.sh resume         # 1 extra iter from 00010000_adapters.safetensors
 ```
+
+`quick-train` is a shorter run for the 12,010-row training set. MLX counts each
+minibatch as an iteration, so batch size 2 and 1,500 iterations process about 3,000
+rows (roughly 25% of the data). Gradient accumulation 4 updates the optimizer once
+per four minibatches; it does not increase the number of rows processed. A full pass
+is about 6,005 iterations with this batch size. The run saves to a separate adapter
+directory so it does not overwrite the serious run.
 
 A custom prompt can be passed as the second argument:
 
