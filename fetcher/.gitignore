@@ -1,0 +1,6 @@
+# Default-deny: publish only the reviewed fetcher and its documentation.
+/*
+!/README.md
+!/fetch_transcripts.py
+!/requirements.txt
+!/.gitignore

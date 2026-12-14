@@ -18,7 +18,7 @@ The reported K-only dataset was built from 1,911 existing plain-text files in th
 - `scripts/validate_k_only_dataset.py` checks JSONL syntax, non-empty text, word bounds, manifest counts, and source/hash separation between splits.
 - `scripts/prepare_dataset.py` is a separate path that reads structured raw transcript JSON records directly and creates manual/full completion and chat variants.
 
-The repository does not include code for downloading YouTube captions or for generating the intermediate `clean transcript/` directory. The K-only builder can use either the existing root `k_only/` directory or another text directory supplied with `--input`.
+The repository includes a separate, conservative caption-fetching utility in `fetcher/`; it expects a locally supplied video list and does not include that list or fetched records. The repository does not include a script for generating the intermediate `clean transcript/` directory. The K-only builder can use either the existing root `k_only/` directory or another text directory supplied with `--input`.
 
 ## Splits and format
 

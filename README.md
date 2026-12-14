@@ -11,6 +11,7 @@ This repository stores and processes a corpus of video transcripts. Its maintain
 | `clean transcript/k_only/` | Processed text with question turns removed, K speaker labels stripped, and bracketed cues removed. |
 | `k_only/` | Existing K-only text corpus. |
 | `data/` | Prepared train, validation, and test datasets plus manifests and statistics. |
+| `fetcher/` | A conservative, resumable transcript fetcher; local transcript data and operational files are excluded from Git. |
 | `scripts/extract_k_only.py` | Produces K-only text files from `clean transcript/`. |
 | `scripts/build_k_only_dataset.py` | Builds deterministic JSONL splits from plain-text K-only files. |
 | `scripts/prepare_dataset.py` | Normalizes raw transcript records, chunks and splits documents, and writes JSONL dataset variants. |
