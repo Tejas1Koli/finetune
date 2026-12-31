@@ -1,0 +1,221 @@
+Loading pretrained model
+Loading datasets
+Training
+Trainable parameters: 0.150% (0.543M/361.821M)
+Starting training..., iters: 97
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 751 will be truncated to 512. Consider pre-splitting your data to save memory.
+Calculating loss...: 0it [00:00, ?it/s]Calculating loss...: 1it [00:00,  4.19it/s]Calculating loss...: 3it [00:00,  7.87it/s]Calculating loss...: 4it [00:00,  6.37it/s]Calculating loss...: 5it [00:00,  5.60it/s]Calculating loss...: 5it [00:00,  5.88it/s]
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 852 will be truncated to 512. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 852 will be truncated to 512. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 870 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 1: Val loss 3.508, Val took 0.864s
+Iter 1: Train loss 4.588, Learning Rate 1.000e-05, It/sec 0.405, Tokens/sec 207.065, Trained Tokens 511, Peak mem 0.664 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 920 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 2: Train loss 3.184, Learning Rate 1.000e-05, It/sec 2.936, Tokens/sec 1500.533, Trained Tokens 1022, Peak mem 0.755 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 852 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 3: Train loss 3.125, Learning Rate 1.000e-05, It/sec 3.344, Tokens/sec 1708.926, Trained Tokens 1533, Peak mem 0.787 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 725 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 4: Train loss 4.025, Learning Rate 1.000e-05, It/sec 3.300, Tokens/sec 1686.400, Trained Tokens 2044, Peak mem 0.787 GB
+Iter 5: Train loss 2.983, Learning Rate 1.000e-05, It/sec 1.790, Tokens/sec 817.943, Trained Tokens 2501, Peak mem 0.787 GB
+Iter 5: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000005_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 739 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 6: Train loss 4.205, Learning Rate 1.000e-05, It/sec 3.322, Tokens/sec 1697.309, Trained Tokens 3012, Peak mem 0.788 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 736 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 7: Train loss 3.869, Learning Rate 1.000e-05, It/sec 3.314, Tokens/sec 1693.501, Trained Tokens 3523, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 794 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 8: Train loss 3.127, Learning Rate 1.000e-05, It/sec 3.321, Tokens/sec 1696.937, Trained Tokens 4034, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 735 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 9: Train loss 4.466, Learning Rate 1.000e-05, It/sec 3.300, Tokens/sec 1686.484, Trained Tokens 4545, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 891 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 10: Train loss 3.362, Learning Rate 1.000e-05, It/sec 3.281, Tokens/sec 1676.617, Trained Tokens 5056, Peak mem 0.790 GB
+Iter 10: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000010_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 957 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 11: Train loss 3.149, Learning Rate 1.000e-05, It/sec 3.170, Tokens/sec 1619.898, Trained Tokens 5567, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 865 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 12: Train loss 3.261, Learning Rate 1.000e-05, It/sec 3.212, Tokens/sec 1641.124, Trained Tokens 6078, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 744 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 13: Train loss 4.845, Learning Rate 1.000e-05, It/sec 3.158, Tokens/sec 1613.799, Trained Tokens 6589, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 747 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 14: Train loss 4.126, Learning Rate 1.000e-05, It/sec 3.202, Tokens/sec 1636.386, Trained Tokens 7100, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 861 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 15: Train loss 3.355, Learning Rate 1.000e-05, It/sec 3.058, Tokens/sec 1562.866, Trained Tokens 7611, Peak mem 0.790 GB
+Iter 15: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000015_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 881 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 16: Train loss 3.307, Learning Rate 1.000e-05, It/sec 3.098, Tokens/sec 1582.999, Trained Tokens 8122, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 803 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 17: Train loss 3.099, Learning Rate 1.000e-05, It/sec 3.157, Tokens/sec 1613.286, Trained Tokens 8633, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 881 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 18: Train loss 3.417, Learning Rate 1.000e-05, It/sec 3.187, Tokens/sec 1628.330, Trained Tokens 9144, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 580 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 19: Train loss 3.232, Learning Rate 1.000e-05, It/sec 3.117, Tokens/sec 1592.643, Trained Tokens 9655, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 737 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 20: Train loss 4.202, Learning Rate 1.000e-05, It/sec 3.174, Tokens/sec 1621.752, Trained Tokens 10166, Peak mem 0.790 GB
+Iter 20: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000020_adapters.safetensors.
+Iter 21: Train loss 3.189, Learning Rate 1.000e-05, It/sec 3.448, Tokens/sec 1627.675, Trained Tokens 10638, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 741 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 22: Train loss 3.986, Learning Rate 1.000e-05, It/sec 3.329, Tokens/sec 1701.144, Trained Tokens 11149, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 733 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 23: Train loss 4.303, Learning Rate 1.000e-05, It/sec 3.287, Tokens/sec 1679.403, Trained Tokens 11660, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 724 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 24: Train loss 3.930, Learning Rate 1.000e-05, It/sec 3.187, Tokens/sec 1628.406, Trained Tokens 12171, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 749 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 25: Train loss 4.498, Learning Rate 1.000e-05, It/sec 3.269, Tokens/sec 1670.474, Trained Tokens 12682, Peak mem 0.790 GB
+Iter 25: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000025_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 949 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 26: Train loss 2.823, Learning Rate 1.000e-05, It/sec 3.204, Tokens/sec 1637.390, Trained Tokens 13193, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 835 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 27: Train loss 3.424, Learning Rate 1.000e-05, It/sec 3.207, Tokens/sec 1638.603, Trained Tokens 13704, Peak mem 0.790 GB
+Iter 28: Train loss 3.311, Learning Rate 1.000e-05, It/sec 4.401, Tokens/sec 712.940, Trained Tokens 13866, Peak mem 0.790 GB
+Iter 29: Train loss 4.322, Learning Rate 1.000e-05, It/sec 3.778, Tokens/sec 1548.973, Trained Tokens 14276, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 534 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 30: Train loss 3.404, Learning Rate 1.000e-05, It/sec 3.329, Tokens/sec 1701.362, Trained Tokens 14787, Peak mem 0.790 GB
+Iter 30: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000030_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 740 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 31: Train loss 3.824, Learning Rate 1.000e-05, It/sec 3.122, Tokens/sec 1595.572, Trained Tokens 15298, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 935 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 32: Train loss 2.823, Learning Rate 1.000e-05, It/sec 3.263, Tokens/sec 1667.593, Trained Tokens 15809, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 827 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 33: Train loss 3.203, Learning Rate 1.000e-05, It/sec 3.165, Tokens/sec 1617.379, Trained Tokens 16320, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 752 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 34: Train loss 4.703, Learning Rate 1.000e-05, It/sec 3.186, Tokens/sec 1628.001, Trained Tokens 16831, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 734 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 35: Train loss 4.347, Learning Rate 1.000e-05, It/sec 3.261, Tokens/sec 1666.176, Trained Tokens 17342, Peak mem 0.790 GB
+Iter 35: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000035_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 740 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 36: Train loss 3.964, Learning Rate 1.000e-05, It/sec 3.116, Tokens/sec 1592.104, Trained Tokens 17853, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 735 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 37: Train loss 4.473, Learning Rate 1.000e-05, It/sec 3.127, Tokens/sec 1598.126, Trained Tokens 18364, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 751 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 38: Train loss 3.931, Learning Rate 1.000e-05, It/sec 3.146, Tokens/sec 1607.796, Trained Tokens 18875, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 806 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 39: Train loss 3.082, Learning Rate 1.000e-05, It/sec 3.118, Tokens/sec 1593.072, Trained Tokens 19386, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 765 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 40: Train loss 4.898, Learning Rate 1.000e-05, It/sec 3.250, Tokens/sec 1660.676, Trained Tokens 19897, Peak mem 0.790 GB
+Iter 40: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000040_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 864 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 41: Train loss 3.332, Learning Rate 1.000e-05, It/sec 3.283, Tokens/sec 1677.566, Trained Tokens 20408, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 958 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 42: Train loss 2.946, Learning Rate 1.000e-05, It/sec 3.206, Tokens/sec 1638.354, Trained Tokens 20919, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 869 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 43: Train loss 3.154, Learning Rate 1.000e-05, It/sec 3.312, Tokens/sec 1692.573, Trained Tokens 21430, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 765 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 44: Train loss 3.933, Learning Rate 1.000e-05, It/sec 3.274, Tokens/sec 1672.931, Trained Tokens 21941, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 868 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 45: Train loss 3.312, Learning Rate 1.000e-05, It/sec 3.292, Tokens/sec 1682.405, Trained Tokens 22452, Peak mem 0.790 GB
+Iter 45: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000045_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 820 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 46: Train loss 2.997, Learning Rate 1.000e-05, It/sec 3.293, Tokens/sec 1682.870, Trained Tokens 22963, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 732 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 47: Train loss 4.235, Learning Rate 1.000e-05, It/sec 3.125, Tokens/sec 1596.695, Trained Tokens 23474, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 745 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 48: Train loss 4.166, Learning Rate 1.000e-05, It/sec 3.131, Tokens/sec 1599.967, Trained Tokens 23985, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 889 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 49: Train loss 3.294, Learning Rate 1.000e-05, It/sec 3.104, Tokens/sec 1586.117, Trained Tokens 24496, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 793 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 50: Train loss 3.622, Learning Rate 1.000e-05, It/sec 3.214, Tokens/sec 1642.297, Trained Tokens 25007, Peak mem 0.790 GB
+Iter 50: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000050_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 858 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 51: Train loss 3.055, Learning Rate 1.000e-05, It/sec 3.285, Tokens/sec 1678.462, Trained Tokens 25518, Peak mem 0.790 GB
+Iter 52: Train loss 4.710, Learning Rate 1.000e-05, It/sec 3.502, Tokens/sec 1635.353, Trained Tokens 25985, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 743 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 53: Train loss 4.656, Learning Rate 1.000e-05, It/sec 3.227, Tokens/sec 1648.890, Trained Tokens 26496, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 862 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 54: Train loss 3.105, Learning Rate 1.000e-05, It/sec 3.316, Tokens/sec 1694.519, Trained Tokens 27007, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 726 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 55: Train loss 4.221, Learning Rate 1.000e-05, It/sec 3.326, Tokens/sec 1699.831, Trained Tokens 27518, Peak mem 0.790 GB
+Iter 55: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000055_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 945 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 56: Train loss 2.894, Learning Rate 1.000e-05, It/sec 3.289, Tokens/sec 1680.487, Trained Tokens 28029, Peak mem 0.790 GB
+Iter 57: Train loss 4.378, Learning Rate 1.000e-05, It/sec 4.134, Tokens/sec 1682.583, Trained Tokens 28436, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 733 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 58: Train loss 4.002, Learning Rate 1.000e-05, It/sec 3.260, Tokens/sec 1666.101, Trained Tokens 28947, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 866 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 59: Train loss 3.010, Learning Rate 1.000e-05, It/sec 3.322, Tokens/sec 1697.787, Trained Tokens 29458, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 850 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 60: Train loss 2.800, Learning Rate 1.000e-05, It/sec 3.342, Tokens/sec 1707.518, Trained Tokens 29969, Peak mem 0.790 GB
+Iter 60: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000060_adapters.safetensors.
+Iter 61: Train loss 3.221, Learning Rate 1.000e-05, It/sec 3.577, Tokens/sec 1613.165, Trained Tokens 30420, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 719 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 62: Train loss 4.381, Learning Rate 1.000e-05, It/sec 3.291, Tokens/sec 1681.748, Trained Tokens 30931, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 897 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 63: Train loss 3.102, Learning Rate 1.000e-05, It/sec 3.255, Tokens/sec 1663.494, Trained Tokens 31442, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 891 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 64: Train loss 3.397, Learning Rate 1.000e-05, It/sec 3.321, Tokens/sec 1697.266, Trained Tokens 31953, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 851 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 65: Train loss 3.160, Learning Rate 1.000e-05, It/sec 3.385, Tokens/sec 1729.648, Trained Tokens 32464, Peak mem 0.790 GB
+Iter 65: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000065_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 705 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 66: Train loss 4.199, Learning Rate 1.000e-05, It/sec 3.367, Tokens/sec 1720.345, Trained Tokens 32975, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 974 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 67: Train loss 3.261, Learning Rate 1.000e-05, It/sec 3.300, Tokens/sec 1686.390, Trained Tokens 33486, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 732 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 68: Train loss 4.369, Learning Rate 1.000e-05, It/sec 3.259, Tokens/sec 1665.432, Trained Tokens 33997, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 857 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 69: Train loss 3.146, Learning Rate 1.000e-05, It/sec 3.349, Tokens/sec 1711.498, Trained Tokens 34508, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 848 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 70: Train loss 3.290, Learning Rate 1.000e-05, It/sec 3.328, Tokens/sec 1700.707, Trained Tokens 35019, Peak mem 0.790 GB
+Iter 70: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000070_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 727 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 71: Train loss 4.057, Learning Rate 1.000e-05, It/sec 3.301, Tokens/sec 1686.990, Trained Tokens 35530, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 848 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 72: Train loss 3.266, Learning Rate 1.000e-05, It/sec 3.341, Tokens/sec 1707.496, Trained Tokens 36041, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 748 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 73: Train loss 4.858, Learning Rate 1.000e-05, It/sec 3.269, Tokens/sec 1670.274, Trained Tokens 36552, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 756 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 74: Train loss 4.737, Learning Rate 1.000e-05, It/sec 3.361, Tokens/sec 1717.326, Trained Tokens 37063, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 910 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 75: Train loss 2.892, Learning Rate 1.000e-05, It/sec 3.340, Tokens/sec 1706.992, Trained Tokens 37574, Peak mem 0.790 GB
+Iter 75: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000075_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 837 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 76: Train loss 3.227, Learning Rate 1.000e-05, It/sec 3.295, Tokens/sec 1683.811, Trained Tokens 38085, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 832 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 77: Train loss 3.216, Learning Rate 1.000e-05, It/sec 3.307, Tokens/sec 1689.998, Trained Tokens 38596, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 733 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 78: Train loss 4.393, Learning Rate 1.000e-05, It/sec 3.221, Tokens/sec 1645.710, Trained Tokens 39107, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 845 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 79: Train loss 3.234, Learning Rate 1.000e-05, It/sec 3.301, Tokens/sec 1687.009, Trained Tokens 39618, Peak mem 0.790 GB
+Iter 80: Train loss 4.415, Learning Rate 1.000e-05, It/sec 4.335, Tokens/sec 1582.422, Trained Tokens 39983, Peak mem 0.790 GB
+Iter 80: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000080_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 693 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 81: Train loss 3.289, Learning Rate 1.000e-05, It/sec 3.274, Tokens/sec 1672.977, Trained Tokens 40494, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 845 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 82: Train loss 2.732, Learning Rate 1.000e-05, It/sec 3.334, Tokens/sec 1703.928, Trained Tokens 41005, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 847 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 83: Train loss 3.020, Learning Rate 1.000e-05, It/sec 3.263, Tokens/sec 1667.306, Trained Tokens 41516, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 902 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 84: Train loss 2.984, Learning Rate 1.000e-05, It/sec 3.303, Tokens/sec 1688.065, Trained Tokens 42027, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 800 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 85: Train loss 3.039, Learning Rate 1.000e-05, It/sec 3.298, Tokens/sec 1685.368, Trained Tokens 42538, Peak mem 0.790 GB
+Iter 85: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000085_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 925 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 86: Train loss 2.969, Learning Rate 1.000e-05, It/sec 3.277, Tokens/sec 1674.774, Trained Tokens 43049, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 868 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 87: Train loss 2.800, Learning Rate 1.000e-05, It/sec 3.285, Tokens/sec 1678.452, Trained Tokens 43560, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 907 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 88: Train loss 2.798, Learning Rate 1.000e-05, It/sec 3.306, Tokens/sec 1689.183, Trained Tokens 44071, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 928 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 89: Train loss 3.688, Learning Rate 1.000e-05, It/sec 3.301, Tokens/sec 1687.006, Trained Tokens 44582, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 852 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 90: Train loss 3.156, Learning Rate 1.000e-05, It/sec 3.282, Tokens/sec 1677.300, Trained Tokens 45093, Peak mem 0.790 GB
+Iter 90: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000090_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 860 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 91: Train loss 3.293, Learning Rate 1.000e-05, It/sec 3.296, Tokens/sec 1684.042, Trained Tokens 45604, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 944 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 92: Train loss 2.790, Learning Rate 1.000e-05, It/sec 3.267, Tokens/sec 1669.500, Trained Tokens 46115, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 743 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 93: Train loss 4.399, Learning Rate 1.000e-05, It/sec 3.225, Tokens/sec 1647.915, Trained Tokens 46626, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 922 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 94: Train loss 3.052, Learning Rate 1.000e-05, It/sec 3.307, Tokens/sec 1690.132, Trained Tokens 47137, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 911 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 95: Train loss 2.808, Learning Rate 1.000e-05, It/sec 3.338, Tokens/sec 1705.582, Trained Tokens 47648, Peak mem 0.790 GB
+Iter 95: Saved adapter weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors and /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/0000095_adapters.safetensors.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 745 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 96: Train loss 4.820, Learning Rate 1.000e-05, It/sec 3.266, Tokens/sec 1669.021, Trained Tokens 48159, Peak mem 0.790 GB
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 852 will be truncated to 512. Consider pre-splitting your data to save memory.
+Calculating loss...: 0it [00:00, ?it/s]Calculating loss...: 2it [00:00,  6.65it/s]Calculating loss...: 4it [00:00,  6.51it/s]Calculating loss...: 5it [00:00,  5.83it/s]Calculating loss...: 5it [00:00,  6.05it/s]
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 852 will be truncated to 512. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 870 will be truncated to 512. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 852 will be truncated to 512. Consider pre-splitting your data to save memory.
+Iter 97: Val loss 3.405, Val took 0.831s
+Iter 97: Train loss 3.026, Learning Rate 1.000e-05, It/sec 3.240, Tokens/sec 1655.724, Trained Tokens 48670, Peak mem 0.790 GB
+Saved final weights to /Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapters.safetensors.

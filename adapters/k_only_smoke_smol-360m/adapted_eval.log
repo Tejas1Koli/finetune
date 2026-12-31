@@ -1,0 +1,8 @@
+Loading pretrained model
+Loading datasets
+Testing
+Calculating loss...: 0it [00:00, ?it/s]Calculating loss...: 1it [00:00,  4.08it/s]Calculating loss...: 2it [00:00,  4.62it/s]Calculating loss...: 3it [00:00,  4.58it/s]Calculating loss...: 4it [00:00,  4.57it/s]Calculating loss...: 4it [00:00,  4.54it/s]
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 722 will be truncated to 512. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 720 will be truncated to 512. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 512 tokens. The longest sentence 723 will be truncated to 512. Consider pre-splitting your data to save memory.
+Test loss 4.367, Test ppl 78.845.

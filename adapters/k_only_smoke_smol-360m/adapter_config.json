@@ -1,0 +1,41 @@
+{
+    "adapter_path": "/Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m",
+    "batch_size": 1,
+    "clear_cache_threshold": 0,
+    "config": null,
+    "data": "/var/folders/sb/t0nhqnps7tz6xt6bnhhtgz700000gn/T/mlx-lm-smoke-qyvh6h9v",
+    "fine_tune_type": "lora",
+    "grad_accumulation_steps": 1,
+    "grad_checkpoint": false,
+    "iters": 97,
+    "learning_rate": 1e-05,
+    "lora_parameters": {
+        "rank": 8,
+        "dropout": 0.0,
+        "scale": 20.0
+    },
+    "lr_schedule": null,
+    "mask_prompt": false,
+    "max_seq_length": 512,
+    "model": "/Users/tejaskoli/.cache/huggingface/hub/models--mlx-community--SmolLM-360M-4bit/snapshots/56c0baf5d7f8716d4e3f7ba212ca48e3c423decd",
+    "num_layers": 4,
+    "optimizer": "adam",
+    "optimizer_config": {
+        "adam": {},
+        "adamw": {},
+        "muon": {},
+        "sgd": {},
+        "adafactor": {}
+    },
+    "project_name": null,
+    "report_to": null,
+    "resume_adapter_file": null,
+    "save_every": 5,
+    "seed": 42,
+    "steps_per_eval": 98,
+    "steps_per_report": 1,
+    "test": false,
+    "test_batches": 500,
+    "train": true,
+    "val_batches": -1
+}

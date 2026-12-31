@@ -1,0 +1,54 @@
+{
+  "model_id": "mlx-community/SmolLM-360M-4bit",
+  "model_path": "/Users/tejaskoli/.cache/huggingface/hub/models--mlx-community--SmolLM-360M-4bit/snapshots/56c0baf5d7f8716d4e3f7ba212ca48e3c423decd",
+  "data_dir": "/Users/tejaskoli/Desktop/finetune/data/k_only_200k",
+  "output_dir": "/Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m",
+  "limits": {
+    "max_train_tokens": 50000,
+    "max_train_seconds": 300,
+    "max_eval_tokens_per_split": 2000,
+    "max_seq_length": 512
+  },
+  "splits": {
+    "train": {
+      "examples": 100,
+      "tokens": 49839
+    },
+    "valid": {
+      "examples": 5,
+      "tokens": 1940
+    },
+    "test": {
+      "examples": 4,
+      "tokens": 1957
+    }
+  },
+  "base_evaluation": {
+    "return_code": 0,
+    "timed_out": false,
+    "duration_seconds": 2.07,
+    "log": "/Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/base_eval.log",
+    "metrics": {
+      "loss": 4.473,
+      "perplexity": 87.599
+    }
+  },
+  "training": {
+    "return_code": 0,
+    "timed_out": false,
+    "duration_seconds": 35.05,
+    "log": "/Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/train.log",
+    "max_iterations": 97,
+    "max_processed_tokens": 49664
+  },
+  "adapted_evaluation": {
+    "return_code": 0,
+    "timed_out": false,
+    "duration_seconds": 2.62,
+    "log": "/Users/tejaskoli/Desktop/finetune/adapters/k_only_smoke_smol-360m/adapted_eval.log",
+    "metrics": {
+      "loss": 4.367,
+      "perplexity": 78.845
+    }
+  }
+}
